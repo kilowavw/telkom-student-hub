@@ -1,0 +1,7 @@
+/supabase/.temp/
+/supabase/.branches/
+.env*
+!.env.example
+.dev.vars*
+*.pem
+*.key

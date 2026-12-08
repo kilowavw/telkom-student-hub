@@ -1,0 +1,44 @@
+{
+  "name": "telkom-student-hub",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "cf:build": "opennextjs-cloudflare build",
+    "cf:preview": "wrangler dev --local --ip 127.0.0.1",
+    "verify:pilot": "node --env-file-if-exists=.env.local scripts/verify-pilot.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.117.2",
+    "@types/leaflet": "^1.9.22",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.49.0",
+    "next": "16.5.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.0"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "1.20.20",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.0",
+    "playwright": "1.65.2",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "wrangler": "4.171.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

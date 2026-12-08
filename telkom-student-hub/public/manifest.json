@@ -1,0 +1,11 @@
+{
+  "name": "Telkom Hub",
+  "short_name": "Telkom Hub",
+  "lang": "id",
+  "description": "Cari dan bagikan tebengan kampus.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f1",
+  "theme_color": "#f5f5f1",
+  "icons": [{ "src": "/hub-icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

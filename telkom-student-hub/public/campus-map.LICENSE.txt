@@ -1,0 +1,20 @@
+Campus map extract © OpenStreetMap contributors.
+Data license: Open Data Commons Open Database License (ODbL) 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+Attribution: https://www.openstreetmap.org/copyright
+
+Source snapshot retrieved on 2026-12-07 using OpenStreetMap's /api/0.6/map endpoint.
+Bounding boxes (west,south,east,north): 107.624,-6.979,107.636,-6.969 and 107.628,-6.971,107.646,-6.956.
+The GeoJSON adaptation retains selected roads, waterways, green areas, and building
+footprints. Coordinates are rounded to five decimals. Contributor and edit metadata
+are omitted. This file describes the campus overview and surrounding blocks.
+
+Download the adapted map data from /campus-map.json on any deployment of the app.
+
+The separate src/lib/routing/campus-roads.json adaptation also uses the OSM API
+bounding box 107.628,-6.971,107.646,-6.956 to cover part of Buahbatu. It retains
+road connectivity and mapped one-way tags, and omits private roads and parking aisles.
+This server-side dataset is distributed in the source tree under the same ODbL terms.
+
+The nearby point-of-interest additions in src/lib/map-places.ts use the same
+snapshot and license. The catalog retains selected names and rounded coordinates.
